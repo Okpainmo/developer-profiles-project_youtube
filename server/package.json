@@ -1,8 +1,8 @@
 {
   "type": "module",
   "scripts": {
-    "start": "node initiate && node app.js",
-    "dev": "node initiate && nodemon app.js"
+    "start": "node init && node initiate && node app.js",
+    "dev": "node init && node initiate && nodemon app.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
